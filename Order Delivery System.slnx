@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DeliveryTests/DeliveryTests.csproj" />
+  <Project Path="Order Delivery System/Order Delivery System.csproj" />
+  <Project Path="OrderDeliverySystemLib/OrderDeliverySystemLib.csproj" />
+</Solution>
